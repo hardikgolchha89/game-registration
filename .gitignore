@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+game-registration-deploy.zip
+mock-server.js
+server.js
